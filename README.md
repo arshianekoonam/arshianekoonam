@@ -16,7 +16,7 @@
 
 - 🔭 I’m currently developing an advanced **Adobe Connect Video Downloader & Renderer** and a **YouTube/Instagram Downloader Bot**.
 - 💻 My expertise lies in **Frontend Web Development** with a deep understanding of modern layouts (Flexbox/Grid).
-- 🎨 I love creating responsive, interactive, and eye-catching UIs using **React** and **Tailwind CSS**.
+- 🎨 I love creating responsive, interactive, and eye-catching UIs using **React**, **React Native**, and **Tailwind CSS**.
 - ⚙️ I also build robust **Python** automation scripts and bots to solve real-world problems.
 
 <br/>
@@ -33,6 +33,7 @@
   <br/>
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 </div>
 
 <div align="center">
